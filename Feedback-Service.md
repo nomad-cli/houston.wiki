@@ -4,7 +4,7 @@ Apple provides a feedback service to query for unregistered device tokens, these
 Houston::Client.development.devices
 ```
 
-## Feedback Service Example
+## Example
 
 In practice, you'll use a reference to instance of the APN object you create (see the Usage section). Here's a rake job that marks device tokens as invalid based on the feedback service from Apple. This example assumes devices are tracked in a model called Device (i.e. User.devices).
 
